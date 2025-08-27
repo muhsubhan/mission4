@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocumentTo-Do App</title>
+<!-- bootstrap icon -->
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-card">
+        <h2>To DO List App</h2>
+        <form action="#" class="todo-form" id="todo_form">
+            <div class="form-input">
+                <input type="text" id="task" class="input-field" placeholder="Tambahkan Agenda" required>
+            </div>
+            <div class="form-input">
+                <input type="text" id="pic" class="input-field" placeholder="Tambah PIC">
+            </div>
+            <div class="form-input">
+                <input type="date" id="when" class="input-field" required>
+            </div>
+            <div class="tombol">
+                <button type="submit" id="simpan" class="simpan" title="simpan todo">
+                    Tambahkan
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="card-pending">
+        <h3>Belum dikerjakan</h3>
+        <ul id="todo_pending">
+            
+        </ul>
+    </div>
+
+    <div class="card-done">
+        <h3>Sudah dikerjakan</h3>
+        <ul id="todo_done">
+            
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

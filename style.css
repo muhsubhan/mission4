@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #153677, #4e085f);
+}
+
+.todo-card,
+.card-pending,
+.card-done {
+    max-width: 480px;
+    width: 100%;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 50px auto 0;
+    background-color: white;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0,5);
+}
+
+.todo-card h2,
+.card-pending h3,
+.card-done h3 {
+    margin-bottom: 15px;
+}
+
+.todo-card .form-input{
+    height: 54px;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.form-input .input-field{
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 400;
+    border-radius: 20px;
+    padding: 18px;
+}
+
+.form-input:has(> input:focus){
+    border-color: royalblue;
+}
+
+.todo-card .tombol{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.todo-card .simpan{
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    background-color: #444;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.todo-card .simpan:hover{
+    background-color: royalblue;
+}
+
+.todo-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.todo-list span{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.todo-list p{
+    font-size: 14px;
+    color: #444;
+    margin-top: 5px;
+}
+
+.card-pending li i {
+    font-size: 24px;
+    cursor: pointer;
+    color: green;
+}
+
+.card-done li i {
+    font-size: 24px;
+    cursor: pointer;
+    color: crimson;
+}
+
+.todo-list i:hover {
+    color: #444;
+}
